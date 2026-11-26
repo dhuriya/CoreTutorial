@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Visualizer | DSA Visualizer</title>
+    <link rel="stylesheet" href="array.css">
+</head>
+<body>
+    <!-- ============ TOP BAR ============ -->
+    <nav class="topbar">
+        <a href="../../index.html" class="back-btn">← Dashboard</a>
+        <h1>📊 Array Visualizer</h1>
+        <div class="spacer"></div>
+    </nav>
+    <!-- ============ MAIN LAYOUT ============ -->
+    <main class="main-layout">
+
+        <!-- LEFT: Visualization + Controls -->
+        <section class="visual-section">
+
+            <!-- Control Panel -->
+            <div class="control-panel">
+                <div class="control-group">
+                    <label>Array Size:</label>
+                    <input type="number" id="array-size" min="3" max="20" value="10">
+                </div>
+
+                <div class="control-group">
+                    <label>Speed:</label>
+                    <input type="range" id="speed" min="1" max="10" value="5">
+                    <span id="speed-label">5x</span>
+                </div>
+
+                <button id="randomize-btn" class="btn primary">🔀 Randomize</button>
+                <button id="custom-btn" class="btn">✏️ Custom Input</button>
+            </div>
+
+            <!-- Visualization Area -->
+            <div id="array-container" class="array-container"></div>
+
+            <!-- Status / Log -->
+            <div id="status" class="status">Array load karein...</div>
+
+        </section>
+
+        <!-- RIGHT: Operations Panel -->
+        <aside class="ops-panel">
+            <h2>Operations</h2>
+
+            <!-- Insert -->
+            <div class="op-box">
+                <h3>➕ Insert</h3>
+                <input type="number" id="insert-value" placeholder="Value">
+                <input type="number" id="insert-index" placeholder="Index (optional)">
+                <button id="insert-btn" class="btn small">Insert</button>
+            </div>
+
+            <!-- Delete -->
+            <div class="op-box">
+                <h3>🗑️ Delete</h3>
+                <input type="number" id="delete-index" placeholder="Index">
+                <button id="delete-btn" class="btn small">Delete</button>
+            </div>
+
+            <!-- Search -->
+            <div class="op-box">
+                <h3>🔍 Search</h3>
+                <input type="number" id="search-value" placeholder="Value">
+                <button id="search-btn" class="btn small">Search</button>
+            </div>
+
+            <!-- Update -->
+            <div class="op-box">
+                <h3>✏️ Update</h3>
+                <input type="number" id="update-index" placeholder="Index">
+                <input type="number" id="update-value" placeholder="New Value">
+                <button id="update-btn" class="btn small">Update</button>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <script src="array.js"></script>
+</body>
+</html>
