@@ -56,6 +56,13 @@ class B implements  A
     }
 
 }
+@FunctionalInterface 
+interface FunctionalInterfaceDemo {
+
+    //void  show();
+    //void  show(int i);
+    int add(int a, int b);
+}
 public class Demo {
     public static void main(String[] args) {
         //--------------------------------------------------
@@ -121,53 +128,20 @@ public class Demo {
         // System.out.println(obj.getName() + " " + obj.getAge());
 
         // Interface
-        A obj;
-        obj = new B();
-        obj.config();
-        obj.show();
-        System.out.println(A.area);
+        // A obj;
+        // obj = new B();
+        // obj.config();
+        // obj.show();
+        // System.out.println(A.area);
+
+        // Functional Interface
+        //FunctionalInterfaceDemo obj = () -> System.out.println("in show"); // lamda expresion
+        //FunctionalInterfaceDemo obj = (i) -> System.out.println("in show " + i);
+        //FunctionalInterfaceDemo obj = i -> System.out.println("in show " + i);
+        FunctionalInterfaceDemo obj = (i,j) -> i + j;
+        int result = obj.add(10,45);
+        System.out.println(result);
 
     }
-    // Q what is Primitive data types in Java?
-    // A: Primitive data types in Java are the most basic data types that are built into
-    // the language. They include int, float, double, char, boolean, byte, short, and long.
-    // Q what is JDK?
-    // A: JDK (Java Development Kit) is a software development kit that contains the
-    // tools needed to develop Java applications, including the JRE and the compiler.
-    //Q what is JVM?
-    // A: JVM (Java Virtual Machine) is a program that executes Java bytecode.
-    //Q what is JRE?
-    // A: JRE (Java Runtime Environment) is a software package that contains the JVM
-    // and the libraries needed to run Java programs.
-
-    // Q what is need to Array in Java?
-    // A: Arrays in Java are used to store multiple values of the same type in a single variable. 
-    // They provide a way to organize and manipulate data efficiently.
-
-    // Q what is drawback of Array in Java?
-    // A: The main drawback of arrays in Java is that they have a fixed size,
-    // which means that once an array is created, its size cannot be changed.
-    // This can lead to wasted memory if the array is not fully utilized, or to errors if the array is too 
-    // small to hold all the required data.
-    // B: Searching
-
-    // Q Why are we need foreach loop?
-    // Q Encapsulation
-    // Q Method Overloading
-    // Q Method Overriding
-    // Q Inheritaince
-    // Q super();
-    // Q packages
-    // Q Access Modifiers
-    // Q Polymorphism
-    // Q Dynamic Method Dispatch
-    // Q final keyword - > variable,method,class
-    // Q object class
-    // Q Downcasting and Upcasting
-    // Q inner class and anonomousclass
-    // Q Interface
-    // Q Enum
-    // Q Annotation
-    // Types of interface
-    // Functinal interface(Single Abstract Method Interface (SAM))
+    
 }
