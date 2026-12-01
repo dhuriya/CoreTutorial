@@ -58,3 +58,39 @@ Bytecode verification checks bytecode for validity and type safety.
 Execution uses interpretation and Just-In-Time (JIT) compilation to run bytecode.
 Memory management allocates and manages runtime memory.
 Garbage collection reclaims memory occupied by unreachable objects.
+
+1. Scanner kya hai?
+Scanner is a class in Java that is used to take input from the user and convert it into different data types like int, float, double and String.
+
+2. BufferedReader kya hai?
+BufferedReader is a class in Java that reads text input efficiently by temporarily storing data in a buffer.
+readLine() is always reture String value. we have to convert manually.
+
+Scanner = Easy input + Automatic data conversion.
+BufferedReader = Fast text reading + Manual data conversion.
+
+Java Identifiers
+An Identifier in java is a name assigned to programming elements such as variables, classes, methods, packages and interfaces.
+Example : myVariable,MYVARIABLE,x,x1,_myVariable,$myVariable,sumOfArray,geeks123
+
+Java Keywords :
+java Keywords are words with predefined meanings that from part of the language syntax. 
+they are used to define data types, control program execution, declare classes, and perform other operations.
+    * Reserved Keywords cannot be used as Identifiers.
+
+Java variables :
+Variables in Java are named storage locations that hold data during program execution. Each variable has a type that determines the values it can hold and the operations that can be performed on it.
+* Local variables must be assigned a value before they are used.
+
+Java DataTypes
+Java data types define the type of data a variable can store in a program. They help the compiler allocate memory efficiently and ensure type safety. Java provides two main categories: primitive and non-primitive data types.
+
+Memory allocation determines how much memory is required for each variable
+Operations support defines what operations can be performed on data
+Each data type has a default value when not initialized
+
+Types of Data Types
+Primitive Data Types: Store simple values directly in memory.
+   (Interger,byte,short,int,long,char,Float,double,Boolean)
+Non-Primitive (Reference) Data Types: Store memory references to objects.
+   (String,Array,Classes)
