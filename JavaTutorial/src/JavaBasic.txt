@@ -1,0 +1,60 @@
+What is Java?
+Java is a high level,class-based object oriented programming language developed by Sun Miscrosysem in 1995 and now mainted 
+by Oracle.
+
+Featuer of Java -:
+* Object-Oriented -> Supports classes, objects, inheritance, encapsulation, polymorphism and abstraction.
+* Platfrom Independent -> Java bytecode runs on different operating systems with a compatible JVM.
+* Robust -> Provides strong type checking and exception handling to improve reliability.
+* Secure -> Includes bytecode verification and built-in security APIs.
+* Multithreading -> Supports the concurrent execution of multiple tasks.
+* Rich Standard Library -> Provides APIs for collections, file handling, networking , and database connectivity.
+* Automatic Memory Management -> Uses garbage collections to reclaim Memory occupied by unreachable objects.
+* High Performance -> Uses Just-in-Time (JIT) compilation to optimize program execution.
+
+Uses of Java :
+Mobile Applications: Used to develop Android applications and maintain existing Android projects.
+Desktop Applications: Used to build graphical applications using JavaFX and Swing.
+Web Applications: Used to develop web applications and REST APIs using frameworks such as Spring Boot.
+Enterprise Applications: Used to build banking, e-commerce, and business management systems.
+Game Development: Used to create games with frameworks such as LibGDX and jMonkeyEngine.
+Big Data Applications: Used in distributed data processing and event-streaming systems such as Apache Hadoop and Apache Kafka.
+Cloud Applications: Used to develop cloud-based applications, microservices, and backend services.
+IoT and Embedded Systems: Used to develop applications for supported embedded devices and connected systems.
+Database Applications: Uses JDBC to connect with relational databases and perform database operations.
+
+Differences between JDK, JRE and JVM ?
+JDK, JRE, and JVM are components of the java Platfrom used for developing and running java applications.
+-> JDK provides tools to compile, debug, and run java applications
+-> JRE provides the Library and runtime components needed to execute java programs.
+-> JVM executes Java bytcode and manages memory and other runtime operations.
+
+                                    JDK
+----------------------------------------------------------------------------------
+|     ______________________________          ________________________________   |
+|     |         JRE                |          |   Development tools           |  |
+|     |                            |          |                               |  |
+|     |      JVM + Libraries set   |          |  java compiler, java Debugger,|  |
+|     |____________________________|          |   etc                         |  |
+|                                             |_______________________________|  |
+|________________________________________________________________________________|
+
+JDK(Java Development Kit) :
+JDK is a software Development kit containing tools required to develop, compile, test, and bebug java applications.
+Example: When a developer writes a Java program, the JDK provides javac for compilation and the java launcher for execution.
+
+JRE(Java Runtime Environment) :
+The JRE traditionally refers to the components required to run java applications. it primarily consists of the JVM and supporting runtime Libraries.
+Example: A user running an already compiled Java application needs a compatible Java runtime but does not need the Java compiler.
+
+JVM(Java Virtual Machine) :
+The JVM is the runtime engine responsible for executing java bytcode. it loads .class file and executes them on the underlying
+operating system and hardware
+
+Main Responsibilities of JVM:
+
+Class loading loads required Java classes into memory.
+Bytecode verification checks bytecode for validity and type safety.
+Execution uses interpretation and Just-In-Time (JIT) compilation to run bytecode.
+Memory management allocates and manages runtime memory.
+Garbage collection reclaims memory occupied by unreachable objects.
