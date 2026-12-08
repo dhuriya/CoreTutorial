@@ -94,3 +94,18 @@ Primitive Data Types: Store simple values directly in memory.
    (Interger,byte,short,int,long,char,Float,double,Boolean)
 Non-Primitive (Reference) Data Types: Store memory references to objects.
    (String,Array,Classes)
+
+wrapper class in java?
+Wrapper classes represent primitive data type as objects. These classes are available in the java.lang and do not require explicit imports
+   Each of the eight primitive data types has a corresponsing wrapper class.
+   wrapper classes  are immutable, meaning thier stored values cannot be modified after creation.
+
+  Primitive Data Type     Wrapper Class
+   byte                    Byte
+   short                   Short
+   int                     Interger
+   long                    Long 
+   float                   Float
+   double                  Double 
+   char                    Char 
+   boolean                 Boolean
