@@ -109,3 +109,28 @@ Wrapper classes represent primitive data type as objects. These classes are avai
    double                  Double 
    char                    Char 
    boolean                 Boolean
+
+Java Methods ?
+A method in java is a block of code that perform specific task. Methods helps organize programs into smaller,reusable units.
+   Methods can accept parameteres and return value.
+   Methods can declared inside classes or interfaces.
+
+components of methods 
+    Modifier, return type, method name, parameteres
+
+Types of Methods
+   1 predefined methods ->
+      Predefined methods are provided by the java standard library and can be used directly in a program
+   2 User-Defined Methods ->
+      User -Defined methods are created by programmers to perform specific task based on application requirements.
+
+Instance and Static Methods :
+java methods can also be classified based on whether they are associated with an object or a class.
+   1 Instance Methods Bleongs to an object and can access instance and static member of its class.
+   2 Static Methods Bleongs to a class and can be called without creating an object
+
+Access Modifiers in Java :
+Access modifiers in Java control the visibility of classes, constructors, and fields. They help implement encapsulation by
+restricting access to different parts of a program.
+
+ 
