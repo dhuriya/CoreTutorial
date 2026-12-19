@@ -1,0 +1,10 @@
+import myPackage1.Class1;   
+import myPackage2.Class2;
+public class pack {
+    public static void main(String[] args) {
+        Class1 obj1 = new Class1();
+        obj1.get1();
+        Class2 obj2 = new Class2();
+        obj2.get2();
+    }
+}
