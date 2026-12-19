@@ -16,12 +16,12 @@ export class TaskService {
   readonly tasks = this.tasksSignal.asReadonly();
 
   // Computed - auto-update jab tasks change hon
-  readonly totalCount = computed(() => this.tasks().length);
+ readonly totalCount = computed(() => this.getTasksForCurrentUser().length);
   readonly completedCount = computed(() =>
-      this.tasks().filter(t => t.completed).length
+    this.getTasksForCurrentUser().filter(t => t.completed).length
   );
   readonly pendingCount = computed(() =>
-    this.tasks().filter(t => !t.completed).length
+    this.getTasksForCurrentUser().filter(t => !t.completed).length
   );
   //----------------CREATE---------------------
   addTask(title: string, decription: string, priority: TaskPriority): void{
