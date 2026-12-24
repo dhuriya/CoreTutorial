@@ -1,0 +1,929 @@
+//------------------------------------------------
+LEVEL 1 – Beginner SQL
+Goal: SQL fundamentals strong karna
+Topic 1: Introduction to SQL & Database
+//------------------------------------------------
+What is SQL?
+What is DBMS and RDBMS?
+What is the difference between SQL and MySQL?
+What is SQL Server?
+What are the different types of SQL commands?
+Explain DDL, DML, DQL, DCL and TCL.
+What is a database?
+What is a table, row and column?
+What is a schema in SQL Server?
+What is the difference between database and schema?
+Topic 2: Data Types
+What are data types in SQL Server?
+Difference between CHAR and VARCHAR?
+Difference between VARCHAR and NVARCHAR?
+Difference between INT, BIGINT and SMALLINT?
+Difference between DATE, DATETIME and DATETIME2?
+What is DECIMAL and NUMERIC?
+What is BIT datatype?
+What is the difference between FLOAT and DECIMAL?
+What happens when you insert an incorrect datatype?
+How do you choose an appropriate datatype?
+Topic 3: CREATE, INSERT, UPDATE, DELETE
+How to create a database?
+How to create a table?
+How to insert a single record?
+How to insert multiple records?
+How to update existing records?
+How to delete a specific record?
+Difference between DELETE, TRUNCATE and DROP?
+How to add a new column to an existing table?
+How to modify a column datatype?
+How to rename a table or column?
+What is IDENTITY in SQL Server?
+What is the difference between INSERT INTO and SELECT INTO?
+Topic 4: SELECT Statement
+How does SELECT work?
+How to fetch all records?
+How to fetch specific columns?
+What is DISTINCT?
+How to use column aliases?
+What is TOP in SQL Server?
+How to fetch the top 5 highest-paid employees?
+What is the difference between TOP and DISTINCT?
+What is ORDER BY?
+How to sort records in ascending and descending order?
+Topic 5: WHERE Clause & Operators
+What is WHERE?
+Difference between WHERE and HAVING?
+What are comparison operators?
+What are logical operators?
+What is BETWEEN?
+What is IN?
+What is NOT IN?
+What is LIKE?
+Explain wildcard characters in SQL.
+How does IS NULL work?
+Difference between AND and OR?
+How do you filter records using multiple conditions?
+//------------------------------------------------
+LEVEL 2 – Intermediate SQL
+//------------------------------------------------
+Goal: Data analysis aur multi-table querying
+Topic 1: Aggregate Functions
+What are aggregate functions?
+Explain COUNT(), SUM(), AVG(), MIN() and MAX().
+Difference between COUNT(*) and COUNT(column)?
+How does COUNT handle NULL values?
+How to find the average salary?
+How to find the maximum order amount?
+How to count unique customers?
+Can aggregate functions be used inside WHERE?
+How to calculate total sales?
+How to calculate average order value?
+Topic 2: GROUP BY
+What is GROUP BY?
+Why do we use GROUP BY?
+What happens when a column is missing from GROUP BY?
+How to count employees department-wise?
+How to calculate category-wise sales?
+How to find customers with more than 5 orders?
+Can we use multiple columns in GROUP BY?
+Difference between GROUP BY and DISTINCT?
+Can aggregate functions be nested?
+How to find monthly revenue?
+Topic 3: HAVING Clause
+What is HAVING?
+Difference between WHERE and HAVING?
+Can HAVING be used without GROUP BY?
+Find departments having more than 5 employees.
+Find customers whose total spending exceeds ₹50,000.
+Find products sold more than 100 times.
+Can we use aggregate functions in HAVING?
+Can we use WHERE and HAVING together?
+How does SQL logically process WHERE, GROUP BY and HAVING?
+Find categories with average product prices above ₹1,000.
+Topic 4: Joins
+What is a JOIN?
+What is INNER JOIN?
+What is LEFT JOIN?
+What is RIGHT JOIN?
+What is FULL OUTER JOIN?
+What is CROSS JOIN?
+What is SELF JOIN?
+Difference between INNER JOIN and LEFT JOIN?
+What happens when there is no matching record?
+How to find customers who have never placed an order?
+How to fetch employee and department details?
+How to find products that have never been sold?
+How to join 3 or more tables?
+What is a Cartesian product?
+Difference between JOIN and UNION?
+Topic 5: Constraints & Keys
+What are constraints?
+What is PRIMARY KEY?
+What is FOREIGN KEY?
+What is UNIQUE constraint?
+What is NOT NULL?
+What is CHECK constraint?
+What is DEFAULT constraint?
+Difference between PRIMARY KEY and UNIQUE KEY?
+Can a table have multiple UNIQUE constraints?
+Can a foreign key contain NULL?
+What is referential integrity?
+What is a composite primary key?
+What is a candidate key?
+What is a surrogate key?
+What happens when you delete a parent record?
+Topic 6: SQL Operators & Set Operations
+What is UNION?
+Difference between UNION and UNION ALL?
+What is INTERSECT?
+What is EXCEPT?
+What are arithmetic operators?
+What are comparison operators?
+What is the difference between EXISTS and IN?
+What is ANY and ALL?
+Can UNION combine tables with different column names?
+What conditions must be satisfied to use UNION?
+//------------------------------------------------
+LEVEL 3 – Advanced SQL
+Goal: Complex queries aur problem-solving
+//------------------------------------------------
+Topic 1: Subqueries
+What is a subquery?
+What are the different types of subqueries?
+What is a correlated subquery?
+Difference between correlated and non-correlated subqueries?
+What is a scalar subquery?
+What is a multi-row subquery?
+Can we use a subquery inside SELECT?
+Can we use a subquery inside FROM?
+Find employees earning more than the average salary.
+Find the second-highest salary using a subquery.
+Find customers who have placed at least one order.
+Find products priced above their category average.
+Find employees earning more than their department average.
+What is the difference between JOIN and subquery?
+When should you use EXISTS instead of IN?
+Topic 2: CTE (Common Table Expression)
+What is a CTE?
+What is the syntax of CTE?
+Difference between CTE and subquery?
+Difference between CTE and temporary table?
+Can we create multiple CTEs?
+Can we use CTE with INSERT?
+Can we use CTE with UPDATE?
+What is a recursive CTE?
+Find the top 3 highest-paid employees in each department.
+Find customers with consecutive monthly purchases.
+Find employees reporting to a particular manager.
+Can a CTE reference itself?
+What is the scope of a CTE?
+Does SQL Server physically store CTE results?
+Can we use multiple CTEs in one query?
+Topic 3: CASE Statement
+What is CASE WHEN?
+Difference between simple CASE and searched CASE?
+Can CASE be used inside SELECT?
+Can CASE be used inside ORDER BY?
+How to categorize products into expensive, medium and cheap?
+How to create conditional salary categories?
+How to perform conditional aggregation?
+Difference between CASE and IIF?
+How to calculate conditional sales?
+Can CASE return different datatypes?
+Topic 4: NULL Handling
+What is NULL?
+Difference between NULL, 0 and empty string?
+What is ISNULL()?
+What is COALESCE()?
+Difference between ISNULL() and COALESCE()?
+What is NULLIF()?
+Why does NULL = NULL not return TRUE?
+How does NULL behave in aggregate functions?
+How to replace NULL values with default values?
+How to identify missing records?
+Topic 5: Date & String Functions
+What is GETDATE()?
+What is SYSDATETIME()?
+What is DATEDIFF()?
+What is DATEADD()?
+What is DATENAME()?
+What is DATEPART()?
+What is EOMONTH()?
+Difference between CAST() and CONVERT()?
+What is FORMAT() and when should you avoid it?
+What is LEN()?
+What is LEFT() and RIGHT()?
+What is SUBSTRING()?
+What is CHARINDEX()?
+What is REPLACE()?
+What is CONCAT()?
+What is TRIM()?
+How to extract year and month from a date?
+How to calculate employee experience?
+How to find orders placed in the last 30 days?
+How to find customers whose names start with a particular character?
+//------------------------------------------------
+LEVEL 4 – Advanced Analytical SQL
+Very Important for Interviews
+//------------------------------------------------
+Topic 1: Window Functions
+What is a window function?
+Difference between aggregate and window functions?
+What is the OVER() clause?
+What is PARTITION BY?
+What is ORDER BY inside OVER()?
+Difference between PARTITION BY and GROUP BY?
+What is ROW_NUMBER()?
+What is RANK()?
+What is DENSE_RANK()?
+Difference between ROW_NUMBER, RANK and DENSE_RANK?
+What is NTILE()?
+What is LAG()?
+What is LEAD()?
+What is FIRST_VALUE()?
+What is LAST_VALUE()?
+What is running total?
+What is moving average?
+What is cumulative sum?
+How to find the second-highest salary in each department?
+How to find the top 3 products by sales in each category?
+How to find duplicate records using ROW_NUMBER?
+How to find month-over-month sales growth?
+How to compare current month sales with previous month sales?
+How to find each customer's first order?
+How to find the latest order for every customer?
+Topic 2: Ranking & Analytical Queries
+Find the top 5 customers by revenue.
+Find the top 3 selling products in every category.
+Find the bottom 5 performing products.
+Find the highest order value for each customer.
+Find the department-wise salary ranking.
+Find employees earning the same salary.
+Find customers with more than one order on the same day.
+Calculate running sales by order date.
+Calculate percentage contribution of each product to total sales.
+Find customers whose spending is increasing every month.
+Topic 3: Recursive CTE
+What is recursive CTE?
+What are anchor and recursive members?
+What is MAXRECURSION?
+How to build an employee-manager hierarchy?
+How to find all subordinates of a manager?
+How to generate a sequence of numbers?
+How to generate calendar dates?
+What is a recursion termination condition?
+What happens if recursive CTE has no termination condition?
+How to traverse hierarchical categories?
+LEVEL 5 – SQL Server Programming
+Topic 1: Views
+What is a View?
+How to create a View?
+What are the advantages of Views?
+What is an indexed View?
+Difference between View and Table?
+Can we update records through a View?
+What is WITH CHECK OPTION?
+Can a View contain JOIN?
+Can we create a View using a CTE?
+What are the limitations of Views?
+Topic 2: Stored Procedures
+What is a Stored Procedure?
+How to create a Stored Procedure?
+How to execute a Stored Procedure?
+What are input parameters?
+What are output parameters?
+What is RETURN in Stored Procedure?
+Difference between Stored Procedure and Function?
+What is parameter sniffing?
+How to pass optional parameters?
+How to handle errors inside Stored Procedures?
+What is WITH RECOMPILE?
+What is EXEC vs sp_executesql?
+How to create a pagination Stored Procedure?
+How to create a sales report Stored Procedure?
+How to return multiple result sets?
+Topic 3: Functions
+What is a User Defined Function?
+What is Scalar Function?
+What is Inline Table-Valued Function?
+What is Multi-Statement Table-Valued Function?
+Difference between Scalar Function and Stored Procedure?
+Can a function modify database records?
+Can a function call a Stored Procedure?
+What is a deterministic function?
+What is a non-deterministic function?
+How to create a function to calculate customer lifetime value?
+Topic 4: Triggers
+What is a Trigger?
+What are DML triggers?
+What are DDL triggers?
+What is an AFTER trigger?
+What is an INSTEAD OF trigger?
+What are inserted and deleted tables?
+Difference between Trigger and Stored Procedure?
+Can a Trigger call another Stored Procedure?
+What is a recursive Trigger?
+What are the disadvantages of Triggers?
+How to maintain an audit log using Triggers?
+Why should triggers be designed carefully for multi-row operations?
+Topic 5: Temporary Tables
+What is a Temporary Table?
+What is a Local Temporary Table?
+What is a Global Temporary Table?
+What is a Table Variable?
+Difference between Temp Table and Table Variable?
+Difference between CTE and Temp Table?
+What is a Table-Valued Parameter?
+Can we create indexes on temporary tables?
+What is the scope of a Temp Table?
+When should we use a Temp Table?
+//------------------------------------------------
+LEVEL 6 – SQL Server Expert Level
+Expert Topics
+//------------------------------------------------
+Topic 1: Indexing
+What is an Index?
+Why do we need indexes?
+What is Clustered Index?
+What is Non-Clustered Index?
+Difference between Clustered and Non-Clustered Index?
+How many clustered indexes can a table have?
+What is a Composite Index?
+What is a Covering Index?
+What is an Included Column?
+What is a Filtered Index?
+What is a Unique Index?
+What is a Heap Table?
+What is Index Seek?
+What is Index Scan?
+What is Key Lookup?
+What is Index Fragmentation?
+What is Index Rebuild?
+What is Index Reorganize?
+What is Fill Factor?
+What is SARGability?
+Topic 2: Query Optimization
+What is Query Optimization?
+What is an Execution Plan?
+Difference between Estimated and Actual Execution Plan?
+What is a Table Scan?
+What is an Index Scan?
+What is an Index Seek?
+What is a Nested Loop Join?
+What is a Hash Join?
+What is a Merge Join?
+What is Query Cost?
+What is Statistics in SQL Server?
+What is Cardinality Estimation?
+What is Parameter Sniffing?
+What is Query Store?
+How to identify slow-running queries?
+Why should we avoid SELECT *?
+Why can functions on indexed columns hurt performance?
+How do indexes improve SELECT performance?
+How can indexes negatively impact INSERT, UPDATE and DELETE?
+How do you optimize a query joining multiple tables?
+Topic 3: Transactions
+What is a Transaction?
+What are ACID properties?
+What is BEGIN TRANSACTION?
+What is COMMIT?
+What is ROLLBACK?
+What is SAVE TRANSACTION?
+What is @@TRANCOUNT?
+What is XACT_STATE()?
+What is an implicit transaction?
+What is an explicit transaction?
+What is an auto-commit transaction?
+How to handle errors inside a transaction?
+What is SET XACT_ABORT ON?
+What is a nested transaction in SQL Server?
+How do you ensure data consistency during a money transfer?
+Topic 4: Locks & Isolation Levels
+What is Locking?
+What is Shared Lock?
+What is Exclusive Lock?
+What is Update Lock?
+What is Intent Lock?
+What is Schema Lock?
+What is Blocking?
+What is Deadlock?
+How does SQL Server detect deadlocks?
+What is Isolation Level?
+Explain READ UNCOMMITTED.
+Explain READ COMMITTED.
+Explain REPEATABLE READ.
+Explain SERIALIZABLE.
+What is SNAPSHOT Isolation?
+What is READ COMMITTED SNAPSHOT?
+What is Dirty Read?
+What is Non-Repeatable Read?
+What is Phantom Read?
+How can you reduce deadlocks?
+Topic 5: Error Handling & Dynamic SQL
+What is TRY...CATCH?
+What is THROW?
+Difference between THROW and RAISERROR?
+What is ERROR_MESSAGE()?
+What is ERROR_NUMBER()?
+What is Dynamic SQL?
+What is sp_executesql?
+Difference between EXEC() and sp_executesql?
+What is SQL Injection?
+How can parameterized queries prevent SQL Injection?
+How to write reusable dynamic queries?
+How to handle transaction failures?
+//------------------------------------------------
+LEVEL 7 – SQL Server Professional Topics
+//------------------------------------------------
+Topic 1: Advanced SQL Server Features
+What is MERGE?
+What is PIVOT?
+What is UNPIVOT?
+What is CROSS APPLY?
+What is OUTER APPLY?
+Difference between CROSS APPLY and INNER JOIN?
+What is JSON_VALUE()?
+What is JSON_QUERY()?
+What is OPENJSON()?
+How to read JSON data in SQL Server?
+How to generate JSON using FOR JSON?
+What is STRING_AGG()?
+What is STRING_SPLIT()?
+What is CHOOSE()?
+What is IIF()?
+What is a Sequence Object?
+What is a Synonym?
+What is a Temporal Table?
+What is Table Partitioning?
+What is a Columnstore Index?
+Topic 2: Database Design & Normalization
+What is Normalization?
+What is 1NF?
+What is 2NF?
+What is 3NF?
+What is BCNF?
+What is Denormalization?
+What is Functional Dependency?
+What is Partial Dependency?
+What is Transitive Dependency?
+What is OLTP?
+What is OLAP?
+Difference between OLTP and OLAP?
+What is a Star Schema?
+What is a Snowflake Schema?
+What is a Fact Table?
+What is a Dimension Table?
+What is a Data Warehouse?
+Topic 3: Security & Administration
+What is Authentication?
+What is Authorization?
+Difference between Login and User?
+What are Database Roles?
+What is GRANT?
+What is DENY?
+What is REVOKE?
+What is Schema-level security?
+What is Backup?
+What is Full Backup?
+What is Differential Backup?
+What is Transaction Log Backup?
+What is Recovery Model?
+Difference between Simple and Full Recovery Model?
+What is Database Restore?
+What is SQL Server Agent?
+What is Database Integrity Check?
+What is DBCC CHECKDB?
+//------------------------------------------------
+LEVEL 8 – Real Interview & Problem-Solving Questions
+Ye level tumhare interview preparation ka sabse important part hoga.
+//------------------------------------------------
+Topic 1: Frequently Asked SQL Problems
+Find the second-highest salary.
+Find the Nth highest salary.
+Find the third-highest salary without using TOP.
+Find duplicate records in a table.
+Delete duplicate records while keeping one record.
+Find employees with the same salary.
+Find employees who earn more than their managers.
+Find the highest-paid employee in every department.
+Find the top 3 salaries in each department.
+Find customers who never placed an order.
+Find products that were never sold.
+Find customers who placed orders in consecutive months.
+Find the first and last order of every customer.
+Find missing ID numbers in a sequence.
+Find gaps between consecutive dates.
+Find consecutive login days of customers.
+Find the percentage contribution of each category to total sales.
+Find month-over-month revenue growth.
+Find customers whose total spending is above average.
+Find the most frequently purchased product.
+Find the second order of every customer.
+Find the longest gap between two orders.
+Find products whose sales are declining.
+Find the top-performing month for each year.
+Find employees whose salaries are greater than their department average.
+Topic 2: Real-World Business Scenarios
+How would you calculate Customer Lifetime Value (CLV)?
+How would you calculate monthly recurring revenue?
+How would you identify inactive customers?
+How would you find customer retention rate?
+How would you calculate product return rate?
+How would you identify low-stock products?
+How would you calculate average order value?
+How would you identify high-value customers?
+How would you calculate year-over-year revenue growth?
+How would you identify customers who purchased once but never returned?
+How would you find revenue lost due to product returns?
+How would you create a daily sales report?
+How would you create a customer segmentation report?
+How would you optimize a query that takes 30 seconds?
+How would you investigate blocking in a production database?
+//------------------------------------------------
+Step 1: Create Database
+//------------------------------------------------
+CREATE DATABASE SQLInterviewDB;
+GO
+USE SQLInterviewDB;
+GO
+USE SQLInterviewDB;
+GO
+-- 1. Departments
+CREATE TABLE Departments (
+    DepartmentID INT IDENTITY(1,1) PRIMARY KEY,
+    DepartmentName VARCHAR(100) NOT NULL
+);
+-- 2. Employees
+CREATE TABLE Employees (
+    EmployeeID INT IDENTITY(1,1) PRIMARY KEY,
+    EmployeeName VARCHAR(100),
+    Email VARCHAR(150) UNIQUE,
+    Salary DECIMAL(12,2),
+    DepartmentID INT,
+    ManagerID INT,
+    JoiningDate DATE,
+    FOREIGN KEY (DepartmentID)
+        REFERENCES Departments(DepartmentID),
+    FOREIGN KEY (ManagerID)
+        REFERENCES Employees(EmployeeID)
+);
+-- 3. Customers
+CREATE TABLE Customers (
+    CustomerID INT IDENTITY(1,1) PRIMARY KEY,
+    CustomerName VARCHAR(100) NOT NULL,
+    Email VARCHAR(150) UNIQUE,
+    City VARCHAR(100),
+    State VARCHAR(100),
+    RegistrationDate DATE,
+    Gender VARCHAR(10)
+);
+-- 4. Categories
+CREATE TABLE Categories (
+    CategoryID INT IDENTITY(1,1) PRIMARY KEY,
+    CategoryName VARCHAR(100) NOT NULL
+);
+-- 5. Suppliers
+CREATE TABLE Suppliers (
+    SupplierID INT IDENTITY(1,1) PRIMARY KEY,
+    SupplierName VARCHAR(150),
+    City VARCHAR(100),
+    ContactNumber VARCHAR(20)
+);
+-- 6. Products
+CREATE TABLE Products (
+    ProductID INT IDENTITY(1,1) PRIMARY KEY,
+    ProductName VARCHAR(150) NOT NULL,
+    CategoryID INT,
+    SupplierID INT,
+    Price DECIMAL(12,2),
+    CostPrice DECIMAL(12,2),
+    IsActive BIT DEFAULT 1,
+    FOREIGN KEY (CategoryID)
+        REFERENCES Categories(CategoryID),
+    FOREIGN KEY (SupplierID)
+        REFERENCES Suppliers(SupplierID)
+);
+-- 7. Orders
+CREATE TABLE Orders (
+    OrderID INT IDENTITY(1,1) PRIMARY KEY,
+    CustomerID INT NOT NULL,
+    EmployeeID INT,
+    OrderDate DATE,
+    OrderStatus VARCHAR(30),
+    FOREIGN KEY (CustomerID)
+        REFERENCES Customers(CustomerID),
+    FOREIGN KEY (EmployeeID)
+        REFERENCES Employees(EmployeeID)
+);
+-- 8. Order Items
+CREATE TABLE OrderItems (
+    OrderItemID INT IDENTITY(1,1) PRIMARY KEY,
+    OrderID INT NOT NULL,
+    ProductID INT NOT NULL,
+    Quantity INT,
+    UnitPrice DECIMAL(12,2),
+    Discount DECIMAL(5,2) DEFAULT 0,
+    FOREIGN KEY (OrderID)
+        REFERENCES Orders(OrderID),
+    FOREIGN KEY (ProductID)
+        REFERENCES Products(ProductID)
+);
+-- 9. Payments
+CREATE TABLE Payments (
+    PaymentID INT IDENTITY(1,1) PRIMARY KEY,
+    OrderID INT NOT NULL,
+    PaymentDate DATE,
+    Amount DECIMAL(12,2),
+    PaymentMethod VARCHAR(50),
+    PaymentStatus VARCHAR(30),
+    FOREIGN KEY (OrderID)
+        REFERENCES Orders(OrderID)
+);
+-- 10. Inventory
+CREATE TABLE Inventory (
+    InventoryID INT IDENTITY(1,1) PRIMARY KEY,
+    ProductID INT NOT NULL,
+    StockQuantity INT,
+    LastUpdated DATETIME2 DEFAULT SYSDATETIME(),
+    FOREIGN KEY (ProductID)
+        REFERENCES Products(ProductID)
+);
+GO
+Step 3: Insert Dummy Data
+USE SQLInterviewDB;
+GO
+-- Departments
+INSERT INTO Departments (DepartmentName)
+VALUES
+('IT'), ('HR'), ('Sales'),
+('Finance'), ('Marketing');
+-- Employees
+INSERT INTO Employees
+(EmployeeName, Email, Salary, DepartmentID, ManagerID, JoiningDate)
+VALUES
+('Amit', 'amit@test.com', 90000, 1, NULL, '2020-01-10'),
+('Rahul', 'rahul@test.com', 70000, 1, 1, '2021-03-15'),
+('Priya', 'priya@test.com', 75000, 1, 1, '2021-06-20'),
+('Neha', 'neha@test.com', 50000, 2, NULL, '2022-01-05'),
+('Rohit', 'rohit@test.com', 60000, 3, NULL, '2019-05-10'),
+('Karan', 'karan@test.com', 45000, 3, 5, '2022-08-12'),
+('Pooja', 'pooja@test.com', 80000, 4, NULL, '2020-11-01'),
+('Ankit', 'ankit@test.com', 55000, 5, NULL, '2023-02-15'),
+('Sneha', 'sneha@test.com', 70000, 1, 1, '2022-04-10'),
+('Vikas', 'vikas@test.com', 45000, 3, 5, '2023-07-01');
+-- Customers
+INSERT INTO Customers
+(CustomerName, Email, City, State, RegistrationDate, Gender)
+VALUES
+('Aarav', 'aarav@test.com', 'Delhi', 'Delhi', '2023-01-10', 'Male'),
+('Riya', 'riya@test.com', 'Noida', 'UP', '2023-02-15', 'Female'),
+('Kabir', 'kabir@test.com', 'Mumbai', 'Maharashtra', '2023-03-20', 'Male'),
+('Ananya', 'ananya@test.com', 'Delhi', 'Delhi', '2023-04-10', 'Female'),
+('Arjun', 'arjun@test.com', 'Pune', 'Maharashtra', '2023-05-12', 'Male'),
+('Isha', 'isha@test.com', 'Noida', 'UP', '2023-06-18', 'Female'),
+('Dev', 'dev@test.com', 'Jaipur', 'Rajasthan', '2023-07-22', 'Male'),
+('Meera', 'meera@test.com', 'Mumbai', 'Maharashtra', '2023-08-05', 'Female'),
+('Aditya', 'aditya@test.com', 'Delhi', 'Delhi', '2023-09-11', 'Male'),
+('Tanya', 'tanya@test.com', 'Lucknow', 'UP', '2023-10-20', 'Female'),
+('Nikhil', 'nikhil@test.com', 'Bhopal', 'MP', '2024-01-15', 'Male');
+-- Categories
+INSERT INTO Categories (CategoryName)
+VALUES
+('Electronics'), ('Clothing'), ('Books'),
+('Home Appliances'), ('Sports');
+-- Suppliers
+INSERT INTO Suppliers
+(SupplierName, City, ContactNumber)
+VALUES
+('Tech Solutions', 'Delhi', '9876543210'),
+('Fashion Hub', 'Mumbai', '9876543211'),
+('Book World', 'Noida', '9876543212'),
+('Home Store', 'Pune', '9876543213'),
+('Sports Zone', 'Jaipur', '9876543214');
+-- Products
+INSERT INTO Products
+(ProductName, CategoryID, SupplierID, Price, CostPrice)
+VALUES
+('Laptop', 1, 1, 60000, 45000),
+('Mobile', 1, 1, 25000, 18000),
+('Headphones', 1, 1, 2000, 1200),
+('T-Shirt', 2, 2, 800, 400),
+('Jeans', 2, 2, 1500, 900),
+('SQL Book', 3, 3, 600, 300),
+('Python Book', 3, 3, 700, 350),
+('Washing Machine', 4, 4, 30000, 23000),
+('Football', 5, 5, 1200, 700),
+('Cricket Bat', 5, 5, 2500, 1500),
+('Smart Watch', 1, 1, 5000, 3200),
+('Mixer Grinder', 4, 4, 3500, 2500);
+-- Orders
+INSERT INTO Orders
+(CustomerID, EmployeeID, OrderDate, OrderStatus)
+VALUES
+(1, 5, '2024-01-05', 'Delivered'),
+(2, 6, '2024-01-10', 'Delivered'),
+(3, 5, '2024-02-15', 'Delivered'),
+(1, 6, '2024-02-20', 'Pending'),
+(4, 5, '2024-03-05', 'Delivered'),
+(5, 6, '2024-03-12', 'Cancelled'),
+(6, 5, '2024-04-10', 'Delivered'),
+(2, 6, '2024-04-15', 'Delivered'),
+(7, 5, '2024-05-20', 'Pending'),
+(8, 6, '2024-05-25', 'Delivered'),
+(9, 5, '2024-06-10', 'Delivered'),
+(3, 6, '2024-06-15', 'Delivered'),
+(1, 5, '2024-07-01', 'Delivered'),
+(4, 6, '2024-07-12', 'Cancelled'),
+(5, 5, '2024-08-05', 'Delivered'),
+(6, 6, '2024-08-20', 'Delivered'),
+(2, 5, '2024-09-10', 'Pending'),
+(8, 6, '2024-09-15', 'Delivered'),
+(9, 5, '2024-10-05', 'Delivered'),
+(10, 6, '2024-10-15', 'Delivered');
+-- Order Items
+INSERT INTO OrderItems
+(OrderID, ProductID, Quantity, UnitPrice, Discount)
+VALUES
+(1, 1, 1, 60000, 5),
+(1, 3, 2, 2000, 0),
+(2, 2, 1, 25000, 0),
+(2, 4, 3, 800, 5),
+(3, 8, 1, 30000, 10),
+(3, 6, 2, 600, 0),
+(4, 11, 2, 5000, 0),
+(5, 1, 1, 60000, 10),
+(5, 9, 2, 1200, 0),
+(6, 5, 2, 1500, 0),
+(7, 2, 2, 25000, 5),
+(7, 3, 1, 2000, 0),
+(8, 6, 3, 600, 0),
+(8, 7, 2, 700, 0),
+(9, 10, 1, 2500, 0),
+(10, 8, 1, 30000, 5),
+(10, 12, 2, 3500, 0),
+(11, 1, 1, 60000, 0),
+(12, 11, 2, 5000, 10),
+(12, 4, 4, 800, 0),
+(13, 2, 1, 25000, 5),
+(13, 6, 2, 600, 0),
+(14, 3, 2, 2000, 0),
+(15, 5, 3, 1500, 5),
+(15, 9, 2, 1200, 0),
+(16, 1, 1, 60000, 10),
+(16, 10, 1, 2500, 0),
+(17, 7, 3, 700, 0),
+(18, 8, 1, 30000, 0),
+(18, 11, 1, 5000, 0),
+(19, 2, 2, 25000, 5),
+(19, 3, 3, 2000, 0),
+(20, 4, 5, 800, 10);
+-- Payments
+INSERT INTO Payments
+(OrderID, PaymentDate, Amount, PaymentMethod, PaymentStatus)
+VALUES
+(1, '2024-01-05', 61700, 'UPI', 'Success'),
+(2, '2024-01-10', 27280, 'Card', 'Success'),
+(3, '2024-02-15', 28200, 'Net Banking', 'Success'),
+(4, '2024-02-20', 10000, 'UPI', 'Pending'),
+(5, '2024-03-05', 55800, 'Card', 'Success'),
+(6, '2024-03-12', 3000, 'UPI', 'Failed'),
+(7, '2024-04-10', 49500, 'Card', 'Success'),
+(8, '2024-04-15', 3200, 'UPI', 'Success'),
+(9, '2024-05-20', 2500, 'UPI', 'Pending'),
+(10, '2024-05-25', 35750, 'Card', 'Success'),
+(11, '2024-06-10', 60000, 'Net Banking', 'Success'),
+(12, '2024-06-15', 14600, 'UPI', 'Success'),
+(13, '2024-07-01', 24970, 'Card', 'Success'),
+(14, '2024-07-12', 4000, 'UPI', 'Failed'),
+(15, '2024-08-05', 6675, 'UPI', 'Success'),
+(16, '2024-08-20', 56500, 'Card', 'Success'),
+(17, '2024-09-10', 2000, 'UPI', 'Pending'),
+(18, '2024-09-15', 35000, 'Card', 'Success'),
+(19, '2024-10-05', 56300, 'Net Banking', 'Success'),
+(20, '2024-10-15', 3600, 'UPI', 'Success');
+-- Inventory
+INSERT INTO Inventory (ProductID, StockQuantity)
+VALUES
+(1, 20), (2, 35), (3, 100),
+(4, 200), (5, 80), (6, 150),
+(7, 120), (8, 15), (9, 60),
+(10, 40), (11, 50), (12, 30);
+GO
+USE SQLInterviewDB;
+GO
+SELECT * FROM Customers;
+SELECT * FROM Employees;
+SELECT * FROM Departments;
+SELECT * FROM Products;
+SELECT * FROM Orders;
+SELECT * FROM OrderItems;
+SELECT * FROM Payments;
+SELECT * FROM Inventory;
+//--------------------------------------------------------------
+5. Final SQL Project – End-to-End E-Commerce Analytics System
+E-Commerce Sales & Business Analytics System
+Project objective
+Ek complete SQL-based business analytics system banana jisme company apni sales, customers, products, employees, payments aur inventory manage aur analyze kar sake.
+//------------------------------------------------
+Project Modules
+//------------------------------------------------
+Module 1: Customer Management
+//------------------------------------------------
+Customer registration data maintain karna.
+New customers identify karna.
+Inactive customers identify karna.
+Repeat customers find karna.
+Customer lifetime value calculate karna.
+Customer segmentation karna.
+//------------------------------------------------
+Module 2: Product & Inventory Management
+//------------------------------------------------
+Product stock maintain karna.
+Low-stock products identify karna.
+Highest-selling products find karna.
+Category-wise product analysis.
+Product profit calculate karna.
+Inventory update karne ke liye Stored Procedure banana.
+//------------------------------------------------
+Module 3: Order Management
+//------------------------------------------------
+New order create karna.
+Order mein multiple products add karna.
+Order total calculate karna.
+Order status update karna.
+Cancelled orders handle karna.
+Order history maintain karna.
+//------------------------------------------------
+Module 4: Payment Management
+//------------------------------------------------
+Multiple payment methods manage karna.
+Successful aur failed payments track karna.
+Pending payments identify karna.
+Payment reconciliation karna.
+Duplicate payment transactions identify karna.
+//------------------------------------------------
+Module 5: Sales Analytics
+//------------------------------------------------
+Daily sales report.
+Weekly sales report.
+Monthly sales report.
+Yearly revenue report.
+Top 10 customers.
+Top 5 selling products.
+Category-wise revenue.
+Month-over-month growth.
+Year-over-year growth.
+Profit and loss analysis.
+Module 6: Advanced SQL Implementation
+Project mein compulsory implement karna:
+SQL Concept
+Project implementation
+Joins
+Multi-table sales reports
+Subqueries
+Above-average customers
+CTE
+Complex sales analysis
+Recursive CTE
+Employee hierarchy
+Window Functions
+Customer ranking
+Views
+Sales reporting views
+Stored Procedures
+Order processing
+Functions
+Profit calculations
+Triggers
+Audit logging
+Temp Tables
+Temporary reporting
+Transactions
+Order and payment processing
+TRY...CATCH
+Error handling
+Indexes
+Query performance
+Dynamic SQL
+Dynamic reporting
+PIVOT
+Monthly sales matrix
+JSON
+API-style data output
+Final Project – Interview Challenges
+Project complete hone ke baad ye business problems solve karni hain:
+Find the top 10 customers based on lifetime spending.
+Find the top 3 products in every category.
+Calculate monthly revenue and growth percentage.
+Find customers who have not ordered in the last 90 days.
+Find products whose inventory is below reorder level.
+Calculate total profit for each category.
+Find customers whose spending increased for three consecutive months.
+Find employees generating the highest revenue.
+Identify failed payments and pending orders.
+Create a Stored Procedure to generate a monthly sales report.
+Create an audit table and Trigger to track product price changes.
+Optimize a slow-running sales report using indexes and execution plans.
+Create a transaction-based order processing system.
+Create a customer ranking report using window functions.
+Create a complete business performance report using multiple CTEs.
+Project completion criteria: Database schema, constraints, sample data, reusable procedures, analytical queries, performance optimization and documentation.

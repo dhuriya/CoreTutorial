@@ -1,0 +1,477 @@
+//------------------------------------------------
+// Level 1: Abstraction Fundamentals
+//------------------------------------------------
+//1. What is Abstraction in Java?
+//2. Why do we need Abstraction in Java?
+//3. What is the main purpose of Abstraction?
+//4. What are the advantages of Abstraction?
+//5. What are the disadvantages of Abstraction?
+//6. How can we achieve Abstraction in Java?
+//7. What are the different ways to achieve Abstraction?
+//8. What is Data Abstraction?
+//9. What is Implementation Hiding?
+//10. What is the difference between Abstraction and Data Hiding?
+//11. What is the difference between Abstraction and Encapsulation?
+//12. What is the difference between Abstraction and Inheritance?
+//13. What is the difference between Abstraction and Polymorphism?
+//14. How does Abstraction reduce code complexity?
+//15. How does Abstraction improve code maintainability?
+//16. How does Abstraction achieve Loose Coupling?
+//17. What is Abstraction Leakage?
+//18. Can we achieve 100% Abstraction in Java?
+//19. Is Abstraction possible without Abstract Class and Interface?
+//20. Give a real-world example of Abstraction.
+//------------------------------------------------
+// Level 2: Abstract Class in Java
+//------------------------------------------------
+//1. What is an Abstract Class in Java?
+//2. Why do we need Abstract Classes?
+//3. Which keyword is used to declare an Abstract Class?
+//4. Can we create an object of an Abstract Class?
+//5. Why can't we instantiate an Abstract Class?
+//6. Can an Abstract Class have constructors?
+//7. Why does an Abstract Class need a constructor?
+//8. Can an Abstract Class have instance variables?
+//9. Can an Abstract Class have static variables?
+//10. Can an Abstract Class have final variables?
+//11. Can an Abstract Class have concrete methods?
+//12. Can an Abstract Class have abstract methods?
+//13. Can an Abstract Class have both abstract and concrete methods?
+//14. Can an Abstract Class have no abstract methods?
+//15. Can an Abstract Class have only abstract methods?
+//16. Can an Abstract Class have static methods?
+//17. Can an Abstract Class have final methods?
+//18. Can an Abstract Class have private methods?
+//19. Can an Abstract Class have protected methods?
+//20. Can an Abstract Class have public methods?
+//21. Can an Abstract Class have a main() method?
+//22. Can an Abstract Class be final?
+//23. Can an Abstract Class be private?
+//24. Can an Abstract Class be protected?
+//25. Can an Abstract Class be static?
+//26. Can an Abstract Class implement an Interface?
+//27. Can an Abstract Class extend another Abstract Class?
+//28. Can an Abstract Class extend a Concrete Class?
+//29. Can an Abstract Class contain instance initializer blocks?
+//30. Can an Abstract Class contain static initializer blocks?
+//31. Can an Abstract Class contain nested classes?
+//32. Can an Abstract Class contain an Enum?
+//33. Can an Abstract Class contain a Record?
+//34. Can an Abstract Class have a private constructor?
+//35. Can an Abstract Class have a protected constructor?
+//------------------------------------------------
+// Level 3: Abstract Methods in Java
+//------------------------------------------------
+//1. What is an Abstract Method?
+//2. How do we declare an Abstract Method?
+//3. Can an Abstract Method have a body?
+//4. Can an Abstract Method be private?
+//5. Can an Abstract Method be final?
+//6. Can an Abstract Method be static?
+//7. Can an Abstract Method be synchronized?
+//8. Can an Abstract Method be native?
+//9. Can an Abstract Method be strictfp?
+//10. Can an Abstract Method have a return type?
+//11. Can an Abstract Method have parameters?
+//12. Can an Abstract Method throw exceptions?
+//13. Can an Abstract Method be overloaded?
+//14. Can an Abstract Method be overridden?
+//15. Can an Abstract Method be declared inside a Concrete Class?
+//16. Can a Concrete Class contain an Abstract Method?
+//17. Why must a class containing an Abstract Method be abstract?
+//18. Can an Abstract Method be declared inside an Interface?
+//19. What happens if a child class does not implement all Abstract Methods?
+//20. Can an Abstract Method be overridden by another Abstract Method?
+//21. Can a child class increase the visibility of an Abstract Method?
+//22. Can a child class decrease the visibility of an Abstract Method?
+//23. Can a child class implement an Abstract Method with a Covariant Return Type?
+//24. Can an Abstract Method declare a Checked Exception?
+//25. What is the difference between Abstract Method and Concrete Method?
+//26. Can an Abstract Method be overloaded with a Concrete Method?
+//27. Can an Abstract Method have a varargs parameter?
+//28. Can an Abstract Method use Generics?
+//29. Can an Abstract Method return an Abstract Class reference?
+//30. Can an Abstract Method return an Interface reference?
+//------------------------------------------------
+// Level 4: Interface Fundamentals
+//------------------------------------------------
+//1. What is an Interface in Java?
+//2. Why do we need Interfaces?
+//3. Which keyword is used to declare an Interface?
+//4. Which keyword is used to implement an Interface?
+//5. Can we create an object of an Interface?
+//6. Can an Interface have variables?
+//7. What is the default nature of Interface variables?
+//8. Are Interface variables public, static, and final by default?
+//9. Can an Interface have constructors?
+//10. Can an Interface have instance variables?
+//11. Can an Interface have static variables?
+//12. Can an Interface have final variables?
+//13. Can an Interface have Abstract Methods?
+//14. Can an Interface have Concrete Methods?
+//15. Can an Interface have a main() method?
+//16. Can an Interface extend another Interface?
+//17. Can an Interface extend multiple Interfaces?
+//18. Can an Interface implement another Interface?
+//19. Can a class implement multiple Interfaces?
+//20. Can an Interface extend a Class?
+//21. Can a class extend an Interface?
+//22. Can an Interface have private methods?
+//23. Can an Interface have protected methods?
+//24. Can an Interface have default methods?
+//25. Can an Interface have static methods?
+//26. Can an Interface have final methods?
+//27. Can an Interface be final?
+//28. Can an Interface be abstract?
+//29. Is an Interface abstract by default?
+//30. Can an Interface have nested classes?
+//31. Can an Interface have nested Interfaces?
+//32. Can an Interface have Enums?
+//33. Can an Interface have Records?
+//34. Can an Interface have static initializer blocks?
+//35. Can an Interface have instance initializer blocks?
+//------------------------------------------------
+// Level 5: Abstract Class vs Interface
+//------------------------------------------------
+//1. What is the difference between Abstract Class and Interface?
+//2. When should we use an Abstract Class?
+//3. When should we use an Interface?
+//4. Can an Abstract Class implement multiple Interfaces?
+//5. Can an Interface extend multiple Interfaces?
+//6. Why can an Abstract Class have constructors but an Interface cannot?
+//7. Why can an Abstract Class have instance variables but an Interface cannot?
+//8. Why are Interface variables public, static, and final by default?
+//9. Can an Abstract Class have both Abstract and Concrete Methods?
+//10. Can an Interface have both Abstract and Concrete Methods?
+//11. What is the difference between Abstract Class and Interface in Multiple Inheritance?
+//12. Which is better: Abstract Class or Interface?
+//13. Can we achieve 100% Abstraction using an Interface?
+//14. Can an Abstract Class provide Partial Abstraction?
+//15. What is the difference between IS-A using Abstract Class and Interface?
+//16. Can a class extend an Abstract Class and implement multiple Interfaces?
+//17. Can an Interface provide common implementation?
+//18. Can an Abstract Class define a Contract?
+//19. Can an Interface maintain Object State?
+//20. What is the difference between Inheritance and Implementation?
+//21. What is the difference between extends and implements?
+//22. What happens when an Abstract Class and Interface have the same method?
+//23. Can an Abstract Class and Interface have methods with identical signatures?
+//24. What happens if an Interface and Abstract Class provide conflicting implementations?
+//25. How do you choose between Abstract Class and Interface in a real-world application?
+//26. Can we replace an Abstract Class with an Interface?
+//27. Can we replace an Interface with an Abstract Class?
+//28. What are the limitations of an Interface compared to an Abstract Class?
+//29. What are the limitations of an Abstract Class compared to an Interface?
+//30. How does an Abstract Class support shared state while an Interface defines a contract?
+//------------------------------------------------
+// Level 6: Java 8 Interface Features
+//------------------------------------------------
+//1. What are the new features introduced in Interfaces in Java 8?
+//2. What is a Default Method in Java?
+//3. Why were Default Methods introduced in Java 8?
+//4. How do we declare a Default Method?
+//5. Can an Interface have multiple Default Methods?
+//6. Can a class override a Default Method?
+//7. Can a Default Method be private?
+//8. Can a Default Method be static?
+//9. Can a Default Method be final?
+//10. Can a Default Method access Interface variables?
+//11. Can a Default Method call another Default Method?
+//12. Can a Default Method be overloaded?
+//13. Can a Default Method be overridden by an Abstract Class?
+//14. Can an Abstract Class inherit a Default Method?
+//15. What happens when two Interfaces have the same Default Method?
+//16. How do we resolve Default Method conflicts?
+//17. Can a class call a Default Method using InterfaceName.super?
+//18. What is the difference between Default Method and Abstract Method?
+//19. What is the purpose of Static Methods in Interfaces?
+//20. Can Interface Static Methods be overridden?
+//21. Can Interface Static Methods be inherited by implementing classes?
+//22. How do we call a Static Method of an Interface?
+//23. Can a Default Method call an Interface Static Method?
+//24. What is the difference between Interface Static Method and Class Static Method?
+//25. How did Default Methods support Backward Compatibility?
+//26. Can two Interfaces have the same Static Method signature?
+//27. Can an Interface Default Method override an Object class method?
+//28. What happens if a superclass and an Interface have the same method?
+//29. What is the method resolution rule for Default Methods?
+//30. Can an Interface inherit a Default Method from another Interface?
+//------------------------------------------------
+// Level 7: Java 9+ Advanced Interface Concepts
+//------------------------------------------------
+//1. What are Private Methods in Interfaces?
+//2. Why were Private Methods introduced in Java 9?
+//3. Can a Private Interface Method be static?
+//4. Can a Private Interface Method be abstract?
+//5. Can a Private Interface Method be final?
+//6. Can a Private Interface Method be called from a Default Method?
+//7. Can a Private Interface Method be called from a Static Method?
+//8. Can a class implementing an Interface access its Private Methods?
+//9. Can a Private Interface Method be overridden?
+//10. What is the difference between Private Static and Private Instance Methods in Interfaces?
+//11. Can an Interface have multiple Private Methods?
+//12. Can an Interface have a private constructor?
+//13. What is the difference between Java 8 and Java 9 Interface features?
+//14. What are the restrictions on Private Methods in Interfaces?
+//15. Can a Private Interface Method be declared without a body?
+//16. Can a Private Interface Method be overloaded?
+//17. Can a Private Interface Method be recursive?
+//18. Can one Private Interface Method call another Private Interface Method?
+//19. Can a Private Interface Method access static Interface variables?
+//20. Can a Private Interface Method access Default Methods?
+//------------------------------------------------
+// Level 8: Functional Interface & Marker Interface
+//------------------------------------------------
+//1. What is a Functional Interface?
+//2. Why do we need Functional Interfaces?
+//3. What is the @FunctionalInterface annotation?
+//4. Can a Functional Interface have multiple Abstract Methods?
+//5. Can a Functional Interface have multiple Default Methods?
+//6. Can a Functional Interface have multiple Static Methods?
+//7. Can a Functional Interface have Private Methods?
+//8. Can a Functional Interface extend another Interface?
+//9. Can a Functional Interface inherit multiple Abstract Methods?
+//10. Can a Functional Interface extend two Functional Interfaces?
+//11. What happens if two parent Interfaces have the same Abstract Method?
+//12. What is the relationship between Functional Interface and Lambda Expression?
+//13. Can we implement a Functional Interface without using a Lambda Expression?
+//14. Can an Abstract Class be a Functional Interface?
+//15. What is the difference between Functional Interface and Normal Interface?
+//16. What is the difference between Predicate, Function, Consumer, and Supplier?
+//17. What is a Marker Interface?
+//18. What are examples of Marker Interfaces in Java?
+//19. What is the difference between Marker Interface and Annotation?
+//20. What is the difference between Functional Interface and Marker Interface?
+//21. What is a SAM Interface?
+//22. What is the difference between SAM and Functional Interface?
+//23. Can Object class methods be declared in a Functional Interface?
+//24. Can a Functional Interface contain methods inherited from Object?
+//25. What happens if a Functional Interface inherits conflicting Abstract Methods?
+//26. Can a Functional Interface have a generic abstract method?
+//27. What is a Generic Functional Interface?
+//28. What is the difference between Lambda Expression and Anonymous Inner Class?
+//29. Can a Lambda Expression be used with an Abstract Class?
+//30. Why can Lambda Expressions target only Functional Interfaces?
+//------------------------------------------------
+// Level 9: Expert Level – Tricky Abstraction Questions
+//------------------------------------------------
+//1. Can we instantiate an Abstract Class indirectly?
+//2. Can we create an object of an Abstract Class using an Anonymous Inner Class?
+//3. Can an Abstract Class have a private constructor?
+//4. Why would we use a private constructor in an Abstract Class?
+//5. Can an Abstract Class have a protected constructor?
+//6. Can an Abstract Class have a final Abstract Method?
+//7. Can an Abstract Class implement an Interface without implementing all its methods?
+//8. Can an Interface extend an Interface containing Default Methods?
+//9. Can an Abstract Class override a Default Method of an Interface?
+//10. What happens when a superclass concrete method conflicts with an Interface Default Method?
+//11. Which method gets priority: Class Method or Interface Default Method?
+//12. What happens when two Interfaces have identical Default Methods?
+//13. What happens when one Interface extends another Interface and overrides its Default Method?
+//14. Can a class implement an Interface without implementing its methods?
+//15. Can an Abstract Class implement multiple Interfaces with conflicting Default Methods?
+//16. Can a class implement an Interface and extend an Abstract Class having the same method?
+//17. What is the difference between Interface Inheritance and Class Inheritance?
+//18. Why does Java allow Multiple Interface Inheritance but not Multiple Class Inheritance?
+//19. Can an Interface have a method with the same signature as an Object class method?
+//20. Why can't an Interface provide a Default Implementation for certain Object methods?
+//21. Can a Default Method override a method from Object class?
+//22. Can an Interface define equals(), hashCode(), and toString() as abstract methods?
+//23. Can an Abstract Class have a method returning its own Abstract Type?
+//24. Can an Abstract Class have static nested classes?
+//25. Can an Interface have Private Static Methods?
+//26. Can an Interface have a Static Method with the same signature as its implementing class?
+//27. What happens if a class inherits the same Abstract Method from multiple Interfaces?
+//28. Can an Abstract Class contain a Lambda Expression?
+//29. Can an Interface be used as a Reference Type?
+//30. Can an Interface Reference hold an object of a class that implements it?
+//31. Can we downcast an Interface Reference to its implementing class?
+//32. What is the difference between Abstract Class Reference and Interface Reference?
+//33. How does Runtime Polymorphism work with Interfaces?
+//34. Can we achieve Multiple Inheritance of Type using Interfaces?
+//35. Can an Interface have a Default Method that calls an Abstract Method?
+//36. Can an Abstract Class have all its methods private?
+//37. Can an Abstract Class have all its methods static?
+//38. Can an Abstract Class have no constructor explicitly declared?
+//39. Can an Interface extend a Functional Interface and remain Functional?
+//40. Can an Abstract Class be instantiated through Reflection?
+//------------------------------------------------
+// Level 10: Output-Based Abstraction Questions
+//------------------------------------------------
+//1. Abstract Class constructor execution order.
+//2. Abstract Class with Concrete and Abstract Methods.
+//3. Abstract Class with Static Methods.
+//4. Abstract Class with Final Methods.
+//5. Abstract Class Reference holding a Child Object.
+//6. Abstract Class with Overridden Methods.
+//7. Abstract Class with Multilevel Inheritance.
+//8. Anonymous Inner Class implementing an Abstract Class.
+//9. Interface Reference holding a Child Object.
+//10. Interface Default Method execution.
+//11. Interface Static Method execution.
+//12. Private Interface Method execution.
+//13. Two Interfaces having the same Default Method.
+//14. Class Method versus Interface Default Method.
+//15. Abstract Class Method versus Interface Default Method.
+//16. Multiple Interfaces with the same Abstract Method.
+//17. Functional Interface with Lambda Expression.
+//18. Functional Interface with Method Reference.
+//19. Marker Interface implementation.
+//20. Interface Variable initialization.
+//21. Abstract Class and Interface having same variable names.
+//22. Interface extending another Interface.
+//23. Multiple Interface Inheritance with Default Methods.
+//24. Interface Default Method calling another Default Method.
+//25. Abstract Class constructor calling an Overridden Child Method.
+//26. Abstract Class with a Private Constructor.
+//27. Interface with overloaded Default Methods.
+//28. Static Method hiding between Interfaces.
+//29. Covariant Return Type in Abstract Class.
+//30. Abstract Class implementing multiple Interfaces.
+//31. Abstract Class with Initialization Blocks.
+//32. Interface Static Variables initialization.
+//33. Generic Interface implementation.
+//34. Functional Interface Inheritance.
+//35. Conflicting Abstract Methods with different Return Types.
+//36. Abstract Class with an Anonymous Object.
+//37. Interface Default Method and Superclass Method conflict.
+//38. Private Interface Method calling another Private Method.
+//39. Lambda Expression with variable capture.
+//40. Abstract Class with multiple constructors.
+//------------------------------------------------
+// Level 11: Real-World & Scenario-Based Questions
+//------------------------------------------------
+//1. How would you design a Payment Gateway using Abstraction?
+//2. How would you implement UPI, Credit Card, and Debit Card payments?
+//3. How would you design a Notification System using Interfaces?
+//4. How would you design a Banking System using Abstract Classes?
+//5. How would you design a Database Connection Abstraction?
+//6. How would you hide implementation details from clients?
+//7. How would you design a Common Service Layer using Abstraction?
+//8. How would you implement multiple Payment Providers?
+//9. How would you design an Authentication System using Interfaces?
+//10. How would you design a File Storage System using Abstraction?
+//11. How would you implement Local, AWS, and Azure Storage Providers?
+//12. How would you design a Logging Framework?
+//13. How would you design a Vehicle System using Abstract Classes?
+//14. How would you design an Employee Payroll System using Abstraction?
+//15. How would you design a Common Repository Interface?
+//16. How would you implement different Database Repositories?
+//17. How would you make an application Loosely Coupled using Interfaces?
+//18. How would you replace one implementation without changing Client Code?
+//19. How would you design an extensible Plugin Architecture?
+//20. How would you design a Third-Party API Integration Layer?
+//21. How would you decide whether to use an Abstract Class or Interface?
+//22. How would you implement common Validation Logic using Abstraction?
+//23. How would you design a Notification System supporting Email, SMS, and WhatsApp?
+//24. How would you design a Strategy-Based Discount System?
+//25. How would you refactor tightly coupled code into an Abstraction-Based Design?
+//26. How would you apply Dependency Inversion Principle using Interfaces?
+//27. How would you design an Abstraction for External Payment Services?
+//28. How would you test an implementation through an Interface?
+//29. How would you design a Framework where users provide their own implementation?
+//30. How would you prevent Clients from depending on Implementation Classes?
+//31. How would you design a Multi-Database Application using Abstraction?
+//32. How would you design a Common API Client for multiple external services?
+//33. How would you design a Payment Refund System using Abstract Classes?
+//34. How would you design a Pluggable Authentication Mechanism?
+//35. How would you design a reusable Validation Framework?
+//------------------------------------------------
+// Level 12: Abstraction with SOLID & Design Patterns
+//------------------------------------------------
+//1. What are the four pillars of OOP?
+//2. What is the Single Responsibility Principle?
+//3. What is the Open/Closed Principle?
+//4. What is the Liskov Substitution Principle?
+//5. What is the Interface Segregation Principle?
+//6. What is the Dependency Inversion Principle?
+//7. How does Abstraction help achieve Dependency Inversion?
+//8. How does Interface Segregation improve Abstraction?
+//9. What is the difference between Dependency Injection and Dependency Inversion?
+//10. What is Tight Coupling?
+//11. What is Loose Coupling?
+//12. How does Abstraction reduce Tight Coupling?
+//13. What is the Strategy Design Pattern?
+//14. How does the Strategy Pattern use Interfaces?
+//15. What is the Template Method Design Pattern?
+//16. How does the Template Method Pattern use Abstract Classes?
+//17. What is the Factory Method Pattern?
+//18. How does Factory Method use Abstraction?
+//19. What is the Abstract Factory Pattern?
+//20. What is the difference between Factory Method and Abstract Factory?
+//21. What is the Adapter Design Pattern?
+//22. How does Adapter Pattern use Interfaces?
+//23. What is the Decorator Design Pattern?
+//24. What is the Bridge Design Pattern?
+//25. How does the Bridge Pattern separate Abstraction from Implementation?
+//26. What is the Repository Pattern?
+//27. How does the Repository Pattern use Abstraction?
+//28. What is the Dependency Injection Principle in Spring?
+//29. How does Spring use Interfaces and Abstract Classes?
+//30. Why is Programming to an Interface important?
+//31. What is Programming to an Abstraction?
+//32. What is the difference between Programming to an Interface and Programming to an Implementation?
+//33. How does Abstraction improve Unit Testing?
+//34. How does Abstraction support Mocking?
+//35. What is the role of Abstraction in Microservices Architecture?
+//------------------------------------------------
+// Level 13: Advanced Java & JVM Related Concepts
+//------------------------------------------------
+//1. How does JVM handle Abstract Methods?
+//2. Can JVM directly instantiate an Abstract Class?
+//3. What happens internally when an Abstract Method is invoked?
+//4. What is AbstractMethodError?
+//5. Under what circumstances can AbstractMethodError occur?
+//6. What is the difference between AbstractMethodError and UnsupportedOperationException?
+//7. How does JVM handle Interface Method Invocation?
+//8. What is invokeinterface in JVM?
+//9. What is invokevirtual in JVM?
+//10. What is invokespecial in JVM?
+//11. What is the difference between invokeinterface and invokevirtual?
+//12. How does JVM resolve Default Interface Methods?
+//13. What is the difference between Abstract Method and Native Method at JVM level?
+//14. How are Abstract Classes represented in Bytecode?
+//15. How are Interfaces represented in Bytecode?
+//16. What is the ACC_ABSTRACT flag?
+//17. How can we inspect Abstract Class Bytecode?
+//18. What is Method Resolution in JVM?
+//19. How does JVM perform Dynamic Method Dispatch with Interfaces?
+//20. What is the role of Reflection in Abstract Classes and Interfaces?
+//21. How can we check whether a class is Abstract using Reflection?
+//22. How can we check whether a method is Abstract using Reflection?
+//23. What is the difference between getMethods() and getDeclaredMethods()?
+//24. How does Generic Type Erasure affect Abstract Methods?
+//25. What are Bridge Methods in Generic Interface Implementations?
+//26. What is a Synthetic Method?
+//27. What happens when an Abstract Method is removed from a superclass?
+//28. What is Binary Compatibility in Java?
+//29. How does JVM handle Interface Evolution?
+//30. How do Default Methods support Interface Evolution?
+//------------------------------------------------
+// Level 14: Modern Java Abstraction
+//------------------------------------------------
+//1. What are Sealed Interfaces in Java?
+//2. Why were Sealed Interfaces introduced?
+//3. What is the difference between Sealed Class and Sealed Interface?
+//4. What are permits, sealed, non-sealed, and final?
+//5. Can a Sealed Interface extend another Interface?
+//6. Can a class implement a Sealed Interface?
+//7. Can an Abstract Class implement a Sealed Interface?
+//8. Can a Sealed Interface restrict its implementations?
+//9. What is Pattern Matching in Java?
+//10. How does Pattern Matching work with Interfaces?
+//11. What is Pattern Matching for instanceof?
+//12. What is Pattern Matching for switch?
+//13. How do Sealed Interfaces work with Pattern Matching?
+//14. What are Records in Java?
+//15. Can a Record implement an Interface?
+//16. Can a Record extend an Abstract Class?
+//17. Why can't a Record extend another class?
+//18. Can an Interface define methods used by Records?
+//19. What is the difference between Records and Abstract Classes?
+//20. How do Sealed Interfaces and Records help in designing Data Models?
+//21. Can an Enum implement an Interface?
+//22. Can an Enum extend an Abstract Class?
+//23. Can an Enum implement multiple Interfaces?
+//24. Can an Anonymous Class implement a Sealed Interface?
+//25. How do modern Java features improve Abstraction?

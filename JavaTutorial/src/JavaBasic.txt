@@ -135,4 +135,9 @@ restricting access to different parts of a program.
 
 Command Line Argument ?
 
+* Multitheading runnable interface thread class
+2 way t implement Multithreading
+- using runnable interface
+- using Thread class
+
  
